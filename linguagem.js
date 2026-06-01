@@ -1,7 +1,10 @@
-function linguagemDosGatosECachorros(animal){
+function linguagemDosAnimais(animal){
     if(animal == 'cachorro')
         return 'au au'
     else if(animal == 'gato')
         return 'miau miau'
-    else return 'informe gato ou cachorro'
+    else if(animal == 'vaca')
+        return 'muuuu'
+    else 
+        return 'Informe gato, cachorro ou vaca'
 }
